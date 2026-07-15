@@ -1,0 +1,171 @@
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        body{
+            display: flex;
+            padding: 20px;
+            font-family: sans-serif;
+            background-color: #f8f8f8;
+        }
+        .left{
+            width: 60%;
+            background-color: #f8f8f8;
+            border-radius: 10px;
+            margin-top: 0;
+        }
+        .cart{
+            width: 35%;
+            text-align: center;
+            background-color: #9ee493;
+            height: fit-content;
+            border-radius: 10px;
+            padding: 20px;
+            box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            max-height: 90vh;
+            overflow-y: auto;
+        }
+        .s2{
+            font-size: 20px;
+            font-weight: 600;
+        }
+        #total{
+            background-color: black;
+            color: white;
+            text-align: end;
+            padding: 10px;
+            margin: 0px 10px;
+            border-radius: 10px;
+            font-weight: 600;
+            margin-top: 10px;
+        }
+        .s1{
+            width: 55%;
+            font-size: 22px;
+            font-weight: 600;
+            position: fixed;
+            display: flex;
+            flex-direction: row;
+            gap:50px;
+            margin-top: 10px;
+            background-color:#9ee493;
+            border-radius: 10px;
+            align-items: center;
+            padding: 0px 20px;
+        }
+        .img1{
+            width: 150px;
+            height: 150px;
+
+        }
+        .product{
+            width: 250px;
+            height: 300px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            padding: 15px;
+            border-radius: 10px;
+            margin-top: 15px;
+            box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+        }
+        .products{
+            display: flex;
+            flex-direction: row;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-top: 50px;
+        }
+        .product:hover{
+            background-color:#9ee493;
+            cursor: pointer;
+            transition: 0.3 ease;
+        }
+        .p1{
+            font-size: 17px;
+            font-weight: 600;
+            text-align: center;
+        }
+        .p2{
+            font-size: 15px;
+            font-weight: 600;
+            text-align: center;
+        }
+        .add{
+            background-color: #218838;
+            border: none;
+            color: white;
+            padding: 8px 15px;
+            border-radius: 5px;
+            font-weight: 600;
+            cursor: pointer;
+        }
+        .add:hover{
+            background-color: #28a745;
+        }
+        #search{
+            width: 500px;
+            height: 40px;
+            border-radius: 10px;
+            margin-top: 5px;
+            margin-bottom: 5px;
+        }
+        #searchBtn{
+            height: 40px;
+            width: 40px;
+            border-radius: 50%;
+            border: white;
+            cursor: pointer;
+        }
+        .cartProduct{
+            width: 92%;
+            height: 100px;
+            margin: auto;
+            background-color: #f8f8f8;
+            border-radius: 10px;
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            justify-content: space-between;
+            padding: 10px 20px;
+            margin-top: 5px;
+        }
+        .cartImg{
+            height: 90px;
+            width: 100px;
+            border-radius: 10px;
+        }
+        .remove{
+            background-color: red;
+            color: white;
+            font-weight: 600;
+            font-size: medium;
+            width: 100px;
+            height: 35px;
+            border: #f8f8f8;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        #quantity{
+            width: 80px;
+            height: 30px;
+        }
+        #update{
+            display: flex;
+            flex-direction: row;
+            gap: 10px;
+        }
+        .p3{
+            font-size: 12px;
+        }
+        .imgTxt{
+            display: flex;
+            flex-direction: column;
+            width: 250px;
+            text-align: start;
+        }
